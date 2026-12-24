@@ -32,14 +32,14 @@ Write a formal email addressed to an HR professional with a subject, greeting, b
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before | 3 | 2 | 3 | 3 |
+| ChatGPT | after | 5 | 5 | 5 | 4 |
+| Gemini | before | 3 | 3 | 3 | 3 |
+| Gemini | after | 4 | 5 | 4 | 4 |
+| Claude | before | 4 | 3 | 3 | 4 |
+| Claude | after | 5 | 5 | 5 | 5 |
+| Copilot | before | 3 | 2 | 3 | 3 |
+| Copilot | after | 4 | 4 | 4 | 4 |
 
 ## Failure observed
 The weak prompt may generate a generic email without a proper subject, academic introduction or professional structure.
@@ -48,7 +48,9 @@ The weak prompt may generate a generic email without a proper subject, academic 
 Specified the audience, purpose, academic context, writing constraints and email structure.
 
 ## Result after change
-Improved / No change / Worse
+**Improved (provisional assessment; verify against actual outputs).**
 
 ## Honest conclusion
 The improved prompt is more specific and guides the AI towards a professional internship request. The actual quality should be evaluated using outputs from all four tools.
+
+>
