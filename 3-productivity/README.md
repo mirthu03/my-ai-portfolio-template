@@ -62,7 +62,7 @@ Responsible AI practices followed:
 - Do not treat AI responses as automatically correct.
 
 ## Folder Structure
-'''text
+
 3-productivity/
 │
 ├── README.md
@@ -70,7 +70,6 @@ Responsible AI practices followed:
 ├── verification-notes.md
 ├── professional-email.md
 └── presentation-outline.md
-'''
 
 ## Learning Outcomes
 
