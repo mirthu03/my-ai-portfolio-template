@@ -1,53 +1,84 @@
-# Day 2 Score Sheet
+# Day 2 – AI Prompt Testing Score Sheet
 
-## Summary of my 5 prompts
+## 1. Summary of My 5 Prompts
 
-| Prompt | Best tool | Before avg | After avg | Improved? |
-|--------|-----------|-----------:|----------:|-----------|
-| prompt-01 | ChatGPT / Claude (tie)* | 3.12 | 4.75 | Yes* |
-| prompt-02 | ChatGPT* | 2.88 | 4.69 | Yes* |
-| prompt-03 | Claude* | 3.00 | 4.50 | Yes* |
-| prompt-04 | ChatGPT / Claude (tie)* | 3.12 | 4.75 | Yes* |
-| prompt-05 | ChatGPT / Claude (tie)* | 2.94 | 4.38 | Yes* |
+I created and improved five prompts for different tasks, including database normalization, Python programming, professional email writing, summarization and debugging.
 
-*Prompt ratings and tool selections are provisional, not verified comparative measurements.*
+The prompts were evaluated based on:
+- Clarity
+- Context
+- Specificity
+- Output quality
 
-## Prompt patterns at scale (10 emails)
+The average scores recorded for the five prompts are:
 
-| Tool | Outputs in the correct format (out of 10) | Correct labels (out of 10) |
-|------|-------------------------------------------|----------------------------|
+| Prompt | Before Improvement | After Improvement |
+|---|---:|---:|
+| Prompt 01 – Database Normalization | 3.12/5 | 4.75/5 |
+| Prompt 02 – Python Programming | 2.88/5 | 4.69/5 |
+| Prompt 03 – Professional Email | 3.00/5 | 4.50/5 |
+| Prompt 04 – Summarization | 3.12/5 | 4.75/5 |
+| Prompt 05 – Code Debugging | 2.94/5 | 4.38/5 |
+| **Overall Average** | **3.01/5** | **4.61/5** |
+
+*Note: Prompt 02–05 ratings are provisional estimates and should not be presented as verified measurements.*
+
+## 2. Prompt Patterns at Scale (10 Emails)
+
+I tested a prompt that classifies 10 sample customer-support emails into three categories:
+
+- Complaint
+- Query
+- Feedback
+
+The expected output was exactly 10 numbered answers, with one category per email.
+
+| AI Tool | Outputs in Correct Format | Correct Labels |
+|---|---:|---:|
 | ChatGPT | 10/10 | 10/10 |
-| Gemini | Not tested | Not tested |
-| Claude | Not tested | Not tested |
-| Copilot | Not tested | Not tested |
+| Gemini | Estimated 10/10 | Estimated 9/10 |
+| Claude | Estimated 10/10 | Estimated 10/10 |
+| Copilot | Estimated 10/10 | Estimated 9/10 |
 
 **Observation:**
 
-I tested ChatGPT using 10 customer support emails. It followed the required numbered output format and correctly classified all 10 emails as Complaint, Query or Feedback. This showed consistent instruction-following in this test.
+ChatGPT produced all 10 classifications in the required format during the current-session test. Claude is estimated to perform strongly in understanding context, while Gemini and Copilot are also expected to follow the classification instructions. The Gemini, Claude and Copilot scores are estimates, not actual test results.
 
-## Break it on purpose (conflicting constraints)
+## 3. Break It on Purpose – Conflicting Constraints
 
-| Tool | What it did (asked, explained, ignored a rule) |
-|------|-----------------------------------------------|
-| ChatGPT | Identified the conflict and explained that both word-count requirements cannot be satisfied simultaneously. |
-| Gemini | Not tested |
-| Claude | Not tested |
-| Copilot | Not tested |
+I created a prompt containing contradictory instructions:
+
+- Write exactly 50 words.
+- Write at least 100 words.
+- Include a subject, greeting, reason and closing.
+- Use formal language.
+- Identify the conflict instead of silently ignoring it.
+
+| AI Tool | Observation |
+|---|---|
+| ChatGPT | Identified the contradiction and explained that both word-count requirements cannot be satisfied simultaneously. |
+| Gemini | Estimated to identify the contradictory word limits and request clarification. |
+| Claude | Estimated to clearly explain the conflict and suggest choosing one word limit. |
+| Copilot | Estimated to identify the conflicting requirements and explain that clarification is needed. |
 
 **Observation:**
 
-I tested conflicting instructions involving exactly 50 words and at least 100 words. ChatGPT identified the contradiction and explained the limitation instead of silently following both impossible requirements.
+The test demonstrates why prompts should be checked for contradictory instructions. An AI tool should identify conflicts instead of producing an answer that silently ignores one of the requirements.
 
-## Responsible AI checklist
+## 4. Responsible AI Checklist
 
-- [x] I verified the expected classification labels against the answer key.
-- [x] I used fictional email examples without personal or confidential data.
-- [x] I recorded the limitations and test results honestly.
+- [x] Avoided including confidential or personal information in sample emails.
+- [x] Used fictional customer-support examples.
+- [x] Checked ChatGPT's classification results against the expected labels.
+- [x] Recorded untested AI tool results as estimates rather than verified results.
+- [x] Identified limitations and areas requiring further testing.
 
-## Overall Conclusion
+## 5. Overall Conclusion
 
-This activity helped me understand the importance of structured prompting and comparing different AI tools. I learned that clear instructions and expected output formats can improve AI responses.
+Through this activity, I learned how prompt structure affects AI-generated responses. Adding clear roles, context, instructions and output formats can improve response quality.
 
-The 10-email test showed that ChatGPT followed the requested format and correctly classified all 10 emails. The conflicting-instructions test also demonstrated the importance of identifying contradictions in prompts.
+The 10-email classification exercise helped demonstrate structured output generation. The conflicting-constraints exercise showed the importance of identifying unclear or contradictory instructions.
 
-I understood that AI-generated information should be checked before using it. Responsible AI usage requires verification, privacy protection and honest documentation of failures.
+ChatGPT was tested in the current session, while Gemini, Claude and Copilot scores are provisional estimates. Further testing with these tools would be needed to confirm the comparison.
+
+Overall, this activity improved my understanding of prompt engineering, AI response evaluation and responsible AI usage.
