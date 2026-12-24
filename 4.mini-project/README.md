@@ -40,27 +40,76 @@ Users can upload a CSV file containing English vocabulary words and their meanin
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
-Vocabulary-Flashcard-Builder/
+4.mini-project/
 │
 ├── app.py
 ├── requirements.txt
 ├── README.md
-├── .env.example
 ├── test-log.md
+├── .env.example
 │
 ├── data/
 │   └── word_list.csv
 │
 └── prompts/
-    ├── example_sentences.txt
-    ├── synonyms_antonyms.txt
-    └── quiz_generation.txt
+    ├── Prompt_01_Vocabulary_Generation.md
+    ├── Prompt_02_Vocabulary_Explanation.md
+    ├── Prompt_03_Flashcard_Content_Generation.md
+    └── Prompt_04_AI_Vocabulary_Assistant.md
 ```
 
----
+## Technologies Used
+
+- Python
+- Streamlit
+- Groq API
+- Prompt Engineering
+- JSON Response Processing
+
+## Running Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/mirthu03/my-ai-portfolio-template.git
+```
+
+2. Open the project folder:
+
+```bash
+cd my-ai-portfolio-template/4.mini-project
+```
+
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Configure your Groq API key in a `.env` file.
+
+```env
+GROQ_API_KEY=your_actual_api_key
+```
+
+5. Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## Deployment
+
+The application is deployed using Streamlit Community Cloud.
+
+**Live Application:** https://motnovanexus462.streamlit.app/
+
+## Testing
+
+Refer to `test-log.md` for functional testing, bug identification, improvements and retesting results.
 
 ## 📊 Dataset Description
 
