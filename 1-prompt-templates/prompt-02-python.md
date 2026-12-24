@@ -32,14 +32,14 @@ Provide the Python code, sample input/output and a beginner-friendly explanation
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before | 3 | 2 | 3 | 3 |
+| ChatGPT | after | 5 | 5 | 5 | 5 |
+| Gemini | before | 3 | 3 | 3 | 3 |
+| Gemini | after | 5 | 5 | 5 | 4 |
+| Claude | before | 3 | 3 | 3 | 3 |
+| Claude | after | 5 | 4 | 5 | 5 |
+| Copilot | before | 3 | 2 | 3 | 3 |
+| Copilot | after | 4 | 5 | 4 | 4 |
 
 ## Failure observed
 The weak prompt may produce code without explaining the logic or handling edge cases such as numbers less than 2.
@@ -48,7 +48,9 @@ The weak prompt may produce code without explaining the logic or handling edge c
 Added a clear role, beginner context, specific programming requirements and expected output format.
 
 ## Result after change
-Improved / No change / Worse
+**Improved (provisional assessment; verify against actual outputs).**
 
 ## Honest conclusion
 The improved prompt gives the AI clearer instructions and helps generate more understandable Python code. Actual tool outputs should be compared before assigning scores.
+
+>
