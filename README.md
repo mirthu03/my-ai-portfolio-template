@@ -10,7 +10,8 @@ I am a passionate Computer Science Engineering student interested in software de
 ## Skills I learned
 - Python
 - Git & GitHub
-- Visual Studio Code, Streamlit
+- Visual Studio Code
+- Streamlit
 
 
 ## My work
@@ -21,4 +22,4 @@ I am a passionate Computer Science Engineering student interested in software de
 | 3 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
 | 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
 | 5 | [4-mini-project](4-mini-project/) | Team project and my role |
-| 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
+| 6 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
