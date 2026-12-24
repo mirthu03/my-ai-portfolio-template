@@ -69,7 +69,9 @@ Responsible AI practices followed:
 ├── summary.md
 ├── verification-notes.md
 ├── professional-email.md
+|__Motnova_Nexus_Project_Presentation (1).pptx
 └── presentation-outline.md
+
 ```
 ## Learning Outcomes
 
