@@ -14,7 +14,7 @@ Motnova Nexus is a Python and Streamlit-based web application that uses Groq AI 
 
 ## Productivity Activities
 
-### 1. Project Summary
+### 1. Summary
 Created a structured project summary using AI assistance, covering:
 - Project overview
 - Objectives
@@ -63,15 +63,14 @@ Responsible AI practices followed:
 
 ## Folder Structure
 
-```text
 3-productivity/
 │
 ├── README.md
-├── project-summary.md
+├── summary.md
 ├── verification-notes.md
 ├── professional-email.md
 └── presentation-outline.md
-```
+
 
 ## Learning Outcomes
 
