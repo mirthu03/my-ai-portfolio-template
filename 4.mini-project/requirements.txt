@@ -1,5 +1,5 @@
 streamlit
-pandas
 groq
-python-dotenv
+pandas
 pyspellchecker
+python-dotenv
