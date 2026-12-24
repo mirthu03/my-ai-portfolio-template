@@ -1,4 +1,4 @@
-# Project Summary – Motnova Nexus
+# Summary – Motnova Nexus
 
 ## Project Title
 Motnova Nexus – AI-Powered Vocabulary Flashcard Builder
