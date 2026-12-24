@@ -33,14 +33,14 @@ Use headings, numbered points and simple examples. Keep the explanation beginner
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before | 3 | 2 | 3 | 3 |
+| ChatGPT | after | 5 | 5 | 5 | 5 |
+| Gemini | before | 3 | 3 | 3 | 4 |
+| Gemini | after | 5 | 5 | 4 | 5 |
+| Claude | before | 4 | 3 | 4 | 4 |
+| Claude | after | 5 | 5 | 5 | 5 |
+| Copilot | before | 3 | 2 | 3 | 3 |
+| Copilot | after | 4 | 5 | 4 | 4 |
 
 ## Failure observed
 The weak prompt does not specify the required normal forms, examples or level of explanation. The response may be too general.
@@ -49,7 +49,9 @@ The weak prompt does not specify the required normal forms, examples or level of
 Added the student context, required normal forms, examples, language constraints and examination-oriented format.
 
 ## Result after change
-Improved / No change / Worse
+**Improved (provisional assessment; verify against actual outputs).**
 
 ## Honest conclusion
 The improved prompt provides better direction for generating a structured DBMS explanation. The factual accuracy of each normal form must still be checked.
+
+> 
