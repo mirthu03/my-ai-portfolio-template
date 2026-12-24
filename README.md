@@ -10,7 +10,7 @@ I am a passionate Computer Science Engineering student interested in software de
 ## Skills I learned
 - Python
 - Git & GitHub
-- Visual Studio Code,streamlit
+- Visual Studio Code, Streamlit
 
 
 ## My work
