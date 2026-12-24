@@ -43,20 +43,38 @@ This project simplifies the process using Generative AI. It analyzes email conte
 | GitHub | Version control and project hosting |
 | Streamlit Community Cloud | Application deployment |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
-AI_Invoice_Extractor/
+2-ai-coding/
 │
-├── extract.py
-├── log.md
-├── requirements.txt
-├── .env
-├── .gitignore
 ├── README.md
-└── .venv/
+├── original_code.py
+├── fixed_code.py
+├── bug-report.md
+└── log.md
 ```
 
+## Bug Identification
+
+The original application had an issue where previous invoice details could remain visible after the user changed the email input.
+
+## Bug Fix
+
+The issue was fixed by introducing invoice source tracking and clearing outdated invoice information whenever the input email changes.
+
+## Testing
+
+The fixed code was tested to verify that previous invoice information does not remain when a new email is submitted.
+
+Refer to `bug-report.md` and `log.md` for the bug explanation and testing evidence.
+
+## Files
+
+- `original_code.py`: Original code containing the bug.
+- `fixed_code.py`: Updated code with the bug fix.
+- `bug-report.md`: Description of the issue and solution.
+- `log.md`: Testing and debugging record.
 ## ⚙️ Installation and Setup
 
 ### 1. Clone the Repository
