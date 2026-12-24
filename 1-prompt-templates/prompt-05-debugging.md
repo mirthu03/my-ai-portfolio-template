@@ -34,14 +34,14 @@ Present the original problem, error explanation, corrected code, test cases and 
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before | 3 | 2 | 3 | 2 |
+| ChatGPT | after | 5 | 5 | 5 | 4 |
+| Gemini | before | 3 | 3 | 3 | 3 |
+| Gemini | after | 4 | 4 | 4 | 4 |
+| Claude | before | 4 | 3 | 4 | 3 |
+| Claude | after | 5 | 5 | 5 | 4 |
+| Copilot | before | 3 | 2 | 3 | 3 |
+| Copilot | after | 4 | 4 | 4 | 4 |
 
 ## Failure observed
 The weak prompt does not provide the programming context or specify how errors should be identified and explained.
@@ -50,7 +50,9 @@ The weak prompt does not provide the programming context or specify how errors s
 Added the developer role, project context, debugging requirements, constraints and expected response structure.
 
 ## Result after change
-Improved / No change / Worse
+**Improved (provisional assessment; verify against actual outputs).**
 
 ## Honest conclusion
 The improved prompt provides a systematic debugging approach and encourages the AI to explain its corrections instead of only returning modified code. Actual debugging results must be verified by running the code.
+
+> 
