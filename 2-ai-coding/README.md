@@ -2,7 +2,7 @@
 
 An AI-powered application that automatically extracts important invoice information from email messages using **Groq AI, Python, and Streamlit**. The application identifies customer details, company names, billing descriptions, invoice amounts, and payment statuses, then stores the extracted information in a structured Markdown log file.
 
-https://aiinvoiceextractor462.streamlit.app/
+[https://my-ai-portfolio-template-ct2ehnekrctfulfjtveagt.streamlit.app/](https://my-ai-portfolio-template-ct2ehnekrctfulfjtveagt.streamlit.app/)
 
 ## 🚀 Project Overview
 
